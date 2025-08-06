@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(30, 30, 30);
+    width: 400px;
+    height: 400px;
+}
+
+.welcome {
+    font-family: "Be Vietnam Pro";
+    opacity: 0%;
+    margin: 0 auto;
+    color: white;
+    font-size: 2rem;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+}
+
+.maindiv {
+    width: 80%;
+    height: 150px;
+}
+
+.fadein {
+    animation: fadein 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    animation-play-state: paused;
+}
+
+.fadeout {
+    animation: fadeout 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    animation-play-state: paused;
+}
+
+
+@keyframes fadein {
+    0% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+
+@keyframes fadeout {
+    0% {
+        opacity: 100%;
+    }
+    100% {
+        opacity: 0;
+    }
+}

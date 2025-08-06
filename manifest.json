@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Timepiece",
+  "version": "1.0.0",
+  "description": "An extension that tracks time spent on productive sites and unlocks leisure sites.",
+  "icons": {
+    "48": "images/time_icon48.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
