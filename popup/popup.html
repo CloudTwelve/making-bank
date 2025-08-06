@@ -9,5 +9,42 @@
         <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     </head>
     <body>
+        <header>
+            <div class="title">timepiece</div>
+            <nav>
+                <div>
+                    <span class="nav-item" id="time">time</span>
+                </div>
+                <div>
+                    <span class="nav-item" id="time">settings</span>
+                </div>
+            </nav>
+        </header>
+        <hr>
+        <main>
+            <div class="section" id="websites">
+                <span class="section-head">Websites</span>
+                <div class="section-inner">
+                    <p>List the sites that you want to spend time on.</p>
+                    <label for="sites">Website name: </label>
+                    <input id="sites" name="sites"></input>
+                </div>
+            </div>
+            <div class="section" id="time">
+                <span class="section-head">Time</span>
+                <div class="section-inner">
+                    <p>List the amount of time that you want to spend productively.</p>
+                    <label for="time-mins">Time (in minutes): </label>
+                    <input id="time-mins" name="time-mins"></input>
+                </div>
+            </div>
+            <button id="save">Save Changes</button>
+            <div class="spacing"></div>
+            <div class="section danger-zone">
+                <span class="section-head">Danger Zone</span>
+                <p>Reset extension here.</p>
+                <button id="reset-button">Reset Data</button>
+            </div>
+        </main>
     </body>
 </html>
